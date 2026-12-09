@@ -206,7 +206,7 @@
       "formato": "reel",
       "titulo": "Capítulo 2 · La brotación",
       "objetivo": "Alcance y guardados: el ciclo de la vid",
-      "estado": "aprobado",
+      "estado": "publicado",
       "slides": [
         {
           "template": "photo",
@@ -224,7 +224,12 @@
         "Viernes: repost de Capítulo 1 (mayo 2025) con 'Ahora viene el 2'"
       ],
       "nota": "Si hay clips nuevos de octubre, esta pieza se publica como Reel (7 a 15 s, texto en pantalla: 'Octubre en Vista Flores · arranca la cosecha 2027').",
-      "reel": "Sale como reel (10 a 15 s) con clips nuevos de brotación filmados en octubre; la pieza fija es la portada. Si no hay clips, sale la foto."
+      "reel": "Sale como reel (10 a 15 s) con clips nuevos de brotación filmados en octubre; la pieza fija es la portada. Si no hay clips, sale la foto.",
+      "publicado": {
+        "fecha": "2026-10-21T16:53:55+00:00",
+        "id": null,
+        "permalink": "https://www.instagram.com/p/Dew4gz1kafF/"
+      }
     },
     {
       "id": "s04-tu-etiqueta",
@@ -234,7 +239,7 @@
       "formato": "carrusel",
       "titulo": "Tu etiqueta. Nuestro vino.",
       "objetivo": "Presupuestos de vino personalizado",
-      "estado": "aprobado",
+      "estado": "publicado",
       "slides": [
         {
           "template": "label",
@@ -289,7 +294,12 @@
         "Martes: caja de preguntas 'Para qué evento lo personalizarías?'",
         "Jueves: mockup de etiqueta con nombre de quien responda",
         "Sábado: repost de un cliente (pedir foto)"
-      ]
+      ],
+      "publicado": {
+        "fecha": "2026-10-28T16:54:40+00:00",
+        "id": "18107396381630293",
+        "permalink": "https://www.instagram.com/p/DfC6J2pnNuZ/"
+      }
     },
     {
       "id": "s05-un-ford-600",
@@ -299,7 +309,7 @@
       "formato": "foto",
       "titulo": "Un Ford 600",
       "objetivo": "Marca y shares: el origen de Andreu",
-      "estado": "listo",
+      "estado": "publicado",
       "slides": [
         {
           "template": "quote",
@@ -316,7 +326,12 @@
       "stories": [
         "Miércoles: foto de archivo del camión si la familia la tiene",
         "Viernes: cita de Felipe Andreu López sobre fondo crema"
-      ]
+      ],
+      "publicado": {
+        "fecha": "2026-11-04T16:53:54+00:00",
+        "id": "18110821939913042",
+        "permalink": "https://www.instagram.com/p/DfU7oLLFFcl/"
+      }
     },
     {
       "id": "s06-regalos-fin-de-ano",
@@ -326,7 +341,7 @@
       "formato": "carrusel",
       "titulo": "Regalos de fin de año con nombre propio",
       "objetivo": "Cerrar pedidos corporativos antes del 5 de diciembre",
-      "estado": "listo",
+      "estado": "publicado",
       "slides": [
         {
           "template": "tag",
@@ -379,7 +394,12 @@
         "Lunes: 'Quedan 3 semanas para pedir' con sticker de link",
         "Jueves: mockup de caja con logo de un cliente (con permiso)",
         "Semana siguiente: repetir con cuenta regresiva al 5 de diciembre"
-      ]
+      ],
+      "publicado": {
+        "fecha": "2026-11-11T16:53:06+00:00",
+        "id": null,
+        "permalink": "https://www.instagram.com/p/Dfm9GoIlJeM/"
+      }
     },
     {
       "id": "s07-doce-meses-de-roble",
@@ -389,7 +409,7 @@
       "formato": "foto",
       "titulo": "Doce meses de roble",
       "objetivo": "Venta de la gama alta",
-      "estado": "listo",
+      "estado": "publicado",
       "slides": [
         {
           "template": "product",
@@ -405,7 +425,12 @@
       "stories": [
         "Martes: 'Cemento o roble?' explicando la diferencia entre Malbec y Prestige",
         "Viernes: sugerencia de maridaje con foto de asado"
-      ]
+      ],
+      "publicado": {
+        "fecha": "2026-11-18T16:53:36+00:00",
+        "id": "18134909602756078",
+        "permalink": "https://www.instagram.com/p/Df4-tgeiSLn/"
+      }
     },
     {
       "id": "s08-dia-del-vino-argentino",
@@ -415,7 +440,7 @@
       "formato": "carrusel",
       "titulo": "Día del Vino Argentino",
       "objetivo": "Alcance con el hashtag del día",
-      "estado": "listo",
+      "estado": "pausado",
       "slides": [
         {
           "template": "trio",
@@ -455,7 +480,7 @@
     {
       "id": "s09-fatal-bien-frio",
       "semana": 9,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-09",
       "pilar": "fatal",
       "formato": "foto",
       "titulo": "Fatal: bien frío",
@@ -485,7 +510,7 @@
       "formato": "foto",
       "titulo": "8 de diciembre de 1937",
       "objetivo": "Marca: el cumpleaños de Felipe Andreu López",
-      "estado": "listo",
+      "estado": "pausado",
       "slides": [
         {
           "template": "quote",
