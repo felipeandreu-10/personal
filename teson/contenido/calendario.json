@@ -485,7 +485,7 @@
       "formato": "foto",
       "titulo": "Fatal: bien frío",
       "objetivo": "Fatal en verano: el Sauvignon Blanc bien frío",
-      "estado": "listo",
+      "estado": "publicado",
       "slides": [
         {
           "template": "fatal",
@@ -500,7 +500,12 @@
       "stories": [
         "Miércoles: botella de Sauvignon Blanc en hielera, sticker de temperatura",
         "Sábado: repost de quien suba una foto con Fatal"
-      ]
+      ],
+      "publicado": {
+        "fecha": "2026-12-09T16:53:03+00:00",
+        "id": "18189997255423315",
+        "permalink": "https://www.instagram.com/p/DgvDV9MlW9g/"
+      }
     },
     {
       "id": "s10-8-de-diciembre-de-1937",
